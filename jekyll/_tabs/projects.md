@@ -24,7 +24,7 @@ Small sites I built. Each one runs in the browser.
       <h2><a href="{{ p.url }}">{{ p.name }}</a></h2>
       <p>{{ p.description }}</p>
       <div class="links">
-        {% if p.docs %}<a class="pill" href="{{ p.docs }}">docs</a>{% endif %}
+        {% if p.docs %}<a class="pill" href="{{ p.docs }}?ref={{ page.url | absolute_url | url_encode }}">docs</a>{% endif %}
         <a class="pill" href="{{ p.source }}">source</a>
       </div>
     </div>

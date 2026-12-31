@@ -1,5 +1,5 @@
 # Projects tab cards (_tabs/projects.md). One entry per hosted project.
-# image: preview picture; docs: hosted docs/<project>/ of its repo (omit if none).
+# image: preview picture; docs: hosted docs/<project>/ of its repo (omit if none). The tab adds ?ref=<this page> so docs show a back link.
 - name: Super simple practical shooting scorer
   url: https://yonatan.besser.dev/super-simple-practical-shooting-scorer/
   image: /assets/img/projects/super-simple-practical-shooting-scorer.png
