@@ -1,0 +1,19 @@
+[modules.conventions]
+source = "github.com/YoyoBesser/yoyo-repo-conventions/dagger@v0.2.0"
+
+[modules.typescript-sdk]
+source = "dagger.io/sdk/typescript"
+
+[sdks.typescript]
+module = "typescript-sdk"
+
+[modules.ci]
+source = ".dagger/modules/ci"
+
+[sdks.typescript.scopes.".dagger/modules/ci"]
+is-module = true
+name = "ci"
+
+[modules.conventions.settings]
+# Site images are served by Pages from plain git; moving them to LFS needs lfs: true in pages-deploy.yml (docs/ci.md#images).
+lfsExclude = ["jekyll/assets/**"]
