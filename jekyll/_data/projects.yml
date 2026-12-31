@@ -6,9 +6,13 @@
   source: https://github.com/YoyoBesser/super-simple-practical-shooting-scorer
   description: Score practical shooting stages on your phone. Sign in with Google to sync.
 
-- name: Laptop stand maker
+- name: Adjustable Laptop Stand Maker
   url: https://yonatan.besser.dev/yoyo-threedee/adjustable-laptop-stand/
   image: https://yonatan.besser.dev/yoyo-threedee/adjustable-laptop-stand/preview.png
   docs: https://yonatan.besser.dev/yoyo-threedee/docs/adjustable-laptop-stand/
   source: https://github.com/YoyoBesser/yoyo-threedee/tree/main/adjustable-laptop-stand
-  description: Design a vertical stand for your laptops, preview it in 3D, and download an STL to print. Remix of windy's adjustable laptop stand (CC BY-NC-SA 4.0).
+  description: >-
+    Design a vertical stand for your laptops, preview it in 3D, and download an STL to print.
+    Based on <a href="https://www.printables.com/model/986699-adjustable-laptop-stand">Adjustable laptop stand</a>
+    by <strong>windy (Chen Ma)</strong> on Printables, remixed to print as one piece.
+    CC BY-NC-SA 4.0.
