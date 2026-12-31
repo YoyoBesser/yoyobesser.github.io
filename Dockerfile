@@ -1,5 +1,5 @@
 # Stage 1: Build the Jekyll site
-FROM ruby:3.1-slim AS build
+FROM ruby:4.0-slim AS build
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
