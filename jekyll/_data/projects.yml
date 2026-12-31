@@ -1,0 +1,14 @@
+# Projects tab cards (_tabs/projects.md). One entry per hosted project.
+# image: preview picture; docs: hosted docs/<project>/ of its repo (omit if none).
+- name: Super simple practical shooting scorer
+  url: https://yonatan.besser.dev/super-simple-practical-shooting-scorer/
+  image: /assets/img/projects/super-simple-practical-shooting-scorer.png
+  source: https://github.com/YoyoBesser/super-simple-practical-shooting-scorer
+  description: Score practical shooting stages on your phone. Sign in with Google to sync.
+
+- name: Laptop stand maker
+  url: https://yonatan.besser.dev/yoyo-threedee/adjustable-laptop-stand/
+  image: https://yonatan.besser.dev/yoyo-threedee/adjustable-laptop-stand/preview.png
+  docs: https://yonatan.besser.dev/yoyo-threedee/docs/adjustable-laptop-stand/
+  source: https://github.com/YoyoBesser/yoyo-threedee/tree/main/adjustable-laptop-stand
+  description: Design a vertical stand for your laptops, preview it in 3D, and download an STL to print. Remix of windy's adjustable laptop stand (CC BY-NC-SA 4.0).
